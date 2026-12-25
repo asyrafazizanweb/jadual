@@ -1,5 +1,5 @@
 // Tukar nombor versi setiap kali fail ikon atau manifest berubah.
-const CACHE = 'jadualku-v1';
+const CACHE = 'jadualku-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
