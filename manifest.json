@@ -3,7 +3,7 @@
   "short_name": "Jadual",
   "description": "Jadual harian, sekolah, penjejak dan penerbitan",
   "lang": "ms",
-  "id": "./",
+  "id": "jadual-saya-app",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
